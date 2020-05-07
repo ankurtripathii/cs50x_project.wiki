@@ -20,5 +20,3 @@ Twilio SMS Messaging API
 Tweepy: Twitter for Python
 
 
-![](https://hackster.imgix.net/uploads/attachments/1094249/temp_schematic_cV04Urj34B.jpg)
-
